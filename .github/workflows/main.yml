@@ -21,17 +21,17 @@ jobs:
       - name: Check out
         uses: actions/checkout@v4
 
+      - name: Generate stats, languages and activity cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/profile_cards.py saipraveen-k dist
+
       - name: Generate snake
         uses: Platane/snk@v3
         with:
           github_user_name: saipraveen-k
           outputs: |
             dist/github-contribution-grid-snake.svg
-
-      - name: Generate stats, languages and activity cards
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/profile_cards.py saipraveen-k dist
 
       - name: Publish to output branch
         uses: peaceiris/actions-gh-pages@v4
