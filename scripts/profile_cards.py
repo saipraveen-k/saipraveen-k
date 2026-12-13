@@ -162,7 +162,7 @@ def stats_card(s: dict) -> str:
             f'<text x="26" y="0" class="label">{label}:</text>'
             f'<text x="245" y="0" class="value">{fmt(value)}</text></g>'
         )
-    first = (s["name"] or "My").split()[0]
+    first = (s["name"] or "My").split()[0].title()
     return card(400, 245, f"{first}'s GitHub Stats", "\n".join(body))
 
 
