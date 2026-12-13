@@ -190,14 +190,14 @@ Every project above has a demo GIF recorded from the running app in its README.
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=saipraveen-k&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=saipraveen-k&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
+  <img src="https://raw.githubusercontent.com/saipraveen-k/saipraveen-k/output/stats.svg" height="180" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/saipraveen-k/saipraveen-k/output/top-langs.svg" height="180" alt="Most used languages" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=saipraveen-k&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+  <img src="https://streak-stats.demolab.com?user=saipraveen-k&theme=tokyonight&hide_border=true" height="180" alt="GitHub streak" />
 </p>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saipraveen-k&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution graph" />
+  <img src="https://raw.githubusercontent.com/saipraveen-k/saipraveen-k/output/activity.svg" width="100%" alt="Contribution activity" />
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/saipraveen-k/saipraveen-k/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake" />

@@ -1,18 +1,26 @@
-name: Generate Snake
+name: Generate profile cards
 
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/profile_cards.py"
+      - ".github/workflows/main.yml"
 
 permissions:
-  contents: write   # 🔥 IMPORTANT (fixes error 128)
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
       - name: Generate snake
         uses: Platane/snk@v3
         with:
@@ -20,8 +28,13 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
 
-      - name: Push snake to output branch
-        uses: peaceiris/actions-gh-pages@v4   # ✅ NEW (Node 24 supported)
+      - name: Generate stats, languages and activity cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/profile_cards.py saipraveen-k dist
+
+      - name: Publish to output branch
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: output
