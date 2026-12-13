@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-praveen-korubilli-88435a255)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/saipraveen-k/sai-praveen-portfolio)
 [![Unstop](https://img.shields.io/badge/Unstop-1C4980?style=for-the-badge&logoColor=white)](https://unstop.com/u/saikor66754)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saipraveen.superj@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saipraveenkorubilli@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/k.sai_praveen/)
 
 <img src="https://komarev.com/ghpvc/?username=saipraveen-k&color=2F81F7&style=flat-square&label=Profile+views" alt="Profile views" />
