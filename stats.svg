@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="245" viewBox="0 0 400 245" role="img" aria-label="SAI&#x27;s GitHub Stats">
-<title>SAI&#x27;s GitHub Stats</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="245" viewBox="0 0 400 245" role="img" aria-label="Sai&#x27;s GitHub Stats">
+<title>Sai&#x27;s GitHub Stats</title>
 <style>
   .title { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #70a5fd; }
   .label { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #38bdae; }
@@ -9,7 +9,7 @@
   @keyframes fade { to { opacity: 1; } }
 </style>
 <rect x="0.5" y="0.5" rx="6" width="399" height="244" fill="#1a1b27"/>
-<text x="25" y="35" class="title">SAI&#x27;s GitHub Stats</text>
+<text x="25" y="35" class="title">Sai&#x27;s GitHub Stats</text>
 <g class="fade" style="animation-delay:150ms" transform="translate(25,62)"><path transform="translate(0,-12)" fill="#bf91f3" d="M1.5 1.75V13.5h13.75a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1-.75-.75V1.75a.75.75 0 0 1 1.5 0Zm14.28 2.53-5.25 5.25a.75.75 0 0 1-1.06 0L7 7.06 4.28 9.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.25-3.25a.75.75 0 0 1 1.06 0L10 7.94l4.72-4.72a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"/><text x="26" y="0" class="label">Contributions (last year):</text><text x="245" y="0" class="value">528</text></g>
 <g class="fade" style="animation-delay:270ms" transform="translate(25,87)"><path transform="translate(0,-12)" fill="#bf91f3" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/><text x="26" y="0" class="label">Commits (last year):</text><text x="245" y="0" class="value">446</text></g>
 <g class="fade" style="animation-delay:390ms" transform="translate(25,112)"><path transform="translate(0,-12)" fill="#bf91f3" d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354Z"/><text x="26" y="0" class="label">Pull requests:</text><text x="245" y="0" class="value">39</text></g>
