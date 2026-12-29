@@ -48,7 +48,7 @@ I build **complete AI products**, not just models: data → model → API → UI
 <td width="50%" valign="top">
 
 ### [MedInsight AI](https://github.com/saipraveen-k/medinsight-ai)
-**Medical-report intelligence.** Upload a lab-report PDF; it extracts parameters, flags abnormal values, scores health risk and explains it in plain language.
+**Medical-report intelligence.** Upload a lab-report PDF; it extracts parameters, flags values outside the reference range and explains them in plain language.
 
 <a href="https://github.com/saipraveen-k/medinsight-ai"><img src="https://github.com/saipraveen-k/medinsight-ai/raw/main/docs/demo.gif" width="100%" alt="MedInsight AI demo" /></a>
 
