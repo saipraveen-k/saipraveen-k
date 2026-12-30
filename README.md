@@ -7,7 +7,7 @@
 **B.Tech in Artificial Intelligence & Machine Learning @ Aditya University · Minor in Quantum Computing**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sai-praveen-korubilli-88435a255)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://sai-praveen-portfolio.onrender.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://sai-praveen-portfolio.vercel.app/)
 [![Unstop](https://img.shields.io/badge/Unstop-1C4980?style=for-the-badge&logoColor=white)](https://unstop.com/u/saikor66754)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saipraveenkorubilli@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/k.sai_praveen/)
@@ -48,7 +48,7 @@ I build **complete AI products**, not just models: data → model → API → UI
 <td width="50%" valign="top">
 
 ### [MedInsight AI](https://github.com/saipraveen-k/medinsight-ai)
-**Medical-report intelligence.** Upload a lab-report PDF; it extracts parameters, flags abnormal values, scores health risk and explains it in plain language.
+**Medical-report intelligence.** Upload a lab-report PDF; it extracts parameters, flags values outside the reference range and explains them in plain language.
 
 <a href="https://github.com/saipraveen-k/medinsight-ai"><img src="https://github.com/saipraveen-k/medinsight-ai/raw/main/docs/demo.gif" width="100%" alt="MedInsight AI demo" /></a>
 
