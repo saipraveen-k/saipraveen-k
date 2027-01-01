@@ -37,22 +37,22 @@ I build **complete AI products**, not just models: data → model → API → UI
 <tr>
 <td width="50%" valign="top">
 
-### [NEXUS AI](https://github.com/saipraveen-k/NEXUS-AI)
-**Autonomous business operating system.** Coordinated AI agents run sales, finance, marketing and operations; every external action needs a human approval bound to a payload hash.
-
-<a href="https://github.com/saipraveen-k/NEXUS-AI"><img src="https://github.com/saipraveen-k/NEXUS-AI/raw/main/docs/demo.gif" width="100%" alt="NEXUS AI demo" /></a>
-
-`Next.js` `FastAPI` `PostgreSQL + RLS` `pgvector` `Redis` `Gemini / Claude`
-
-</td>
-<td width="50%" valign="top">
-
 ### [MedInsight AI](https://github.com/saipraveen-k/medinsight-ai)
-**Medical-report intelligence.** Upload a lab-report PDF; it extracts parameters, flags values outside the reference range and explains them in plain language.
+**Medical-report intelligence.** Upload a lab-report PDF; it extracts parameters, flags values outside the reference range and explains them in plain language. [Open the live site](https://medinsight-ai.vercel.app).
 
 <a href="https://github.com/saipraveen-k/medinsight-ai"><img src="https://github.com/saipraveen-k/medinsight-ai/raw/main/docs/demo.gif" width="100%" alt="MedInsight AI demo" /></a>
 
 `FastAPI` `Next.js` `PDF extraction` `NLP`
+
+</td>
+<td width="50%" valign="top">
+
+### [NiyamDrishti](https://github.com/saipraveen-k/niyamdrishti)
+**Government policy and scholarship guide.** Explains what changed between versions of a policy and checks which scholarships a student qualifies for, using rules a person has approved.
+
+<a href="https://github.com/saipraveen-k/niyamdrishti"><img src="https://github.com/saipraveen-k/niyamdrishti/raw/main/docs/demo.gif" width="100%" alt="NiyamDrishti demo" /></a>
+
+`FastAPI` `Next.js` `PostgreSQL` `Supabase` `Document AI`
 
 </td>
 </tr>
@@ -106,7 +106,6 @@ I build **complete AI products**, not just models: data → model → API → UI
 
 | Project | What it does | Stack |
 |---|---|---|
-| [NiyamDrishti](https://github.com/saipraveen-k/niyamdrishti) | Explains government policy changes and matches students to scholarships | FastAPI · Next.js · Supabase |
 | [TruthLens AI](https://github.com/saipraveen-k/TruthLens-AI) | News credibility, bias and misinformation analysis | NLP · FastAPI · React |
 | [AquaGuard AI](https://github.com/saipraveen-k/AquaGuard-AI) | Flood risk, ship-distress and oil-spill early warning (Imagine Cup 2026) | ML · Flask · Azure |
 | [DRISHTIX](https://github.com/saipraveen-k/drishtix-sih26091) | Business advisory for rural micro-entrepreneurs (Smart India Hackathon 2026) | Next.js · AI |
@@ -117,7 +116,7 @@ I build **complete AI products**, not just models: data → model → API → UI
 | [JEEVA RAKSHA](https://github.com/saipraveen-k/JEEVA-RAKSHA) | Animal-rescue management (IEEE YESIST12 2026, 1st in prelims) | Next.js · Express · MongoDB |
 | [Portfolio](https://github.com/saipraveen-k/sai-praveen-portfolio) | My cinematic 3D portfolio site | Next.js · Three.js |
 
-Every project above has a demo GIF recorded from the running app in its README.
+Most of these have a demo GIF recorded from the running app in their README.
 
 ---
 
